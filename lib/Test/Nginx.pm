@@ -134,6 +134,8 @@ sub has_module($) {
 			=> '(?s)^(?!.*--without-http_autoindex_module)',
 		geo	=> '(?s)^(?!.*--without-http_geo_module)',
 		map	=> '(?s)^(?!.*--without-http_map_module)',
+		condition
+			=> '(?s)^(?!.*--without-http_condition_module)',
 		referer	=> '(?s)^(?!.*--without-http_referer_module)',
 		rewrite	=> '(?s)^(?!.*--without-http_rewrite_module)',
 		proxy	=> '(?s)^(?!.*--without-http_proxy_module)',
@@ -186,6 +188,8 @@ sub has_module($) {
 			=> '(?s)^(?!.*--without-stream_limit_conn_module)',
 		stream_map
 			=> '(?s)^(?!.*--without-stream_map_module)',
+		stream_condition
+			=> '(?s)^(?!.*--without-stream_condition_module)',
 		stream_pass
 			=> '(?s)^(?!.*--without-stream_pass_module)',
 		stream_return
